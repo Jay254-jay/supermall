@@ -1,0 +1,6 @@
+[build]
+  command = "make all"
+  publish = "clients/dist"
+
+[context.production.environment]
+  NODE_VERSION = "18"

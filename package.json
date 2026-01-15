@@ -1,0 +1,10 @@
+{
+  "name": "supermall",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "cd clients && npm run dev",
+    "build": "cd clients && npm run build",
+    "preview": "cd clients && npm run preview"
+  }
+}
