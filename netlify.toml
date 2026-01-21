@@ -1,5 +1,5 @@
 [build]
-  command = "make all"
+  command = "npm --prefix clients ci && npm --prefix clients run build"
   publish = "clients/dist"
 
 [context.production.environment]

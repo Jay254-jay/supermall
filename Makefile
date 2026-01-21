@@ -1,2 +1,4 @@
 all:
-	npm run build
+	npm --prefix clients ci
+	npm --prefix clients run build
+
